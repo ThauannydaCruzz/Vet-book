@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\API",
+    "\\src\\CadastroContext",
+    "\\src\\SharedKernel",
+    "\\src\\VeterinarioContext"
+  ],
+  "SelectedNode": "\\src\\API\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

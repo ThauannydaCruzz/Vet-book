@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\AgendamentoContext",
+    "\\src\\AgendamentoContext\\Infrastructure",
+    "\\src\\AgendamentoContext\\Infrastructure\\Data",
+    "\\src\\CadastroContext",
+    "\\src\\CadastroContext\\Application",
+    "\\src\\CadastroContext\\Application\\UseCases",
+    "\\src\\CadastroContext\\Application\\UseCases\\Donos",
+    "\\src\\VeterinarioContext",
+    "\\src\\VeterinarioContext\\Infrastructure"
+  ],
+  "SelectedNode": "\\src\\CadastroContext\\Application\\UseCases\\Donos\\ValidarCredenciaisDonoUseCase.cs",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,971 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\ValidarCredenciaisDonoUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\UseCases\\Donos\\ValidarCredenciaisDonoUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultaUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\UseCases\\ObterConsultaUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorVeterinarioUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorVeterinarioUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorPetUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorPetUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ConfirmarConsultaUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\UseCases\\ConfirmarConsultaUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\CancelarConsultaUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\UseCases\\CancelarConsultaUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\AgendarConsultaUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\UseCases\\AgendarConsultaUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Interfaces\\IUnitOfWork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\SharedKernel\\Interfaces\\IUnitOfWork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Interfaces\\IRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\SharedKernel\\Interfaces\\IRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\VetBook.SharedKernel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\SharedKernel\\VetBook.SharedKernel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\VetBook.AgendamentoContext.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Infrastructure\\VetBook.AgendamentoContext.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoUnitOfWork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoUnitOfWork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\VetBook.AgendamentoContext.Application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\VetBook.AgendamentoContext.Application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\Mappings\\AgendamentoMappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\Mappings\\AgendamentoMappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\DTOs\\ConsultaDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\DTOs\\ConsultaDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\VetBook.AgendamentoContext.Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Domain\\VetBook.AgendamentoContext.Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\Enums\\StatusConsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Domain\\Enums\\StatusConsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\Entities\\Consulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Domain\\Entities\\Consulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\VeterinarioContext\\Application\\Validators\\VeterinarioValidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\VeterinarioContext\\Application\\Validators\\VeterinarioValidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Exceptions\\NotFoundException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\SharedKernel\\Exceptions\\NotFoundException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Entities\\BaseEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\SharedKernel\\Entities\\BaseEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Mappings\\CadastroMappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\Mappings\\CadastroMappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Exceptions\\DomainException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\SharedKernel\\Exceptions\\DomainException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\Services\\ConsultaService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Application\\Services\\ConsultaService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Repositories\\ConsultaRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\AgendamentoContext\\Infrastructure\\Repositories\\ConsultaRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\RemoverDonoUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\UseCases\\Donos\\RemoverDonoUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\ListarDonosUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\UseCases\\Donos\\ListarDonosUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\CriarDonoUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\UseCases\\Donos\\CriarDonoUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\ConsultasController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Controllers\\ConsultasController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\tests\\Unit\\VeterinarioContext\\VeterinarioTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Unit\\VeterinarioContext\\VeterinarioTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Authentication\\JwtSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Authentication\\JwtSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\ValueObjects\\Email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\SharedKernel\\ValueObjects\\Email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\ValueObjects\\Cpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\SharedKernel\\ValueObjects\\Cpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\JwtSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\JwtSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Authentication\\JwtTokenService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Authentication\\JwtTokenService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\VetBook.API.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\VetBook.API.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Middlewares\\GlobalExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Middlewares\\GlobalExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\DonosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Controllers\\DonosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\ClinicasController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Controllers\\ClinicasController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\PetsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Controllers\\PetsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\VeterinariosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\API\\Controllers\\VeterinariosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook..F1384276.Up2Date||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook..F1384276.Up2Date||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\VetBook.CadastroContext.Application.csproj.nuget.g.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\obj\\VetBook.CadastroContext.Application.csproj.nuget.g.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Services\\PetService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\Services\\PetService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Services\\DonoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\Services\\DonoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook.CadastroContext.Application.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook.CadastroContext.Application.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\AtualizarDonoUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\UseCases\\Donos\\AtualizarDonoUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Pets\\AtualizarPetUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\UseCases\\Pets\\AtualizarPetUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Pets\\CriarPetUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\UseCases\\Pets\\CriarPetUseCase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\DTOs\\PetDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\DTOs\\PetDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\DTOs\\DonoDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Application\\DTOs\\DonoDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Domain\\Interfaces\\IDonoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CadastroContext\\Domain\\Interfaces\\IDonoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ObterConsultasPorVeterinarioUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorVeterinarioUseCase.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorVeterinarioUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorVeterinarioUseCase.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorVeterinarioUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T21:29:53.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConfirmarConsultaUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ConfirmarConsultaUseCase.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\UseCases\\ConfirmarConsultaUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ConfirmarConsultaUseCase.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\UseCases\\ConfirmarConsultaUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T21:29:49.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ObterConsultaUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultaUseCase.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\UseCases\\ObterConsultaUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultaUseCase.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\UseCases\\ObterConsultaUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:44:05.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValidarCredenciaisDonoUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\ValidarCredenciaisDonoUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\UseCases\\Donos\\ValidarCredenciaisDonoUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\ValidarCredenciaisDonoUseCase.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\UseCases\\Donos\\ValidarCredenciaisDonoUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:30:41.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CancelarConsultaUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\CancelarConsultaUseCase.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\UseCases\\CancelarConsultaUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\CancelarConsultaUseCase.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\UseCases\\CancelarConsultaUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T21:29:44.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-06-09T21:28:32.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ObterConsultasPorPetUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorPetUseCase.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorPetUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorPetUseCase.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\UseCases\\ObterConsultasPorPetUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:43:55.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "src\\SharedKernel\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T21:28:24.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VetBook.SharedKernel.csproj",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\VetBook.SharedKernel.csproj",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\VetBook.SharedKernel.csproj",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\VetBook.SharedKernel.csproj",
+              "RelativeToolTip": "src\\SharedKernel\\VetBook.SharedKernel.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T21:28:20.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "src\\SharedKernel\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:07:46.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AgendarConsultaUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\AgendarConsultaUseCase.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\UseCases\\AgendarConsultaUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\UseCases\\AgendarConsultaUseCase.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\UseCases\\AgendarConsultaUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:42:53.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VetBook.AgendamentoContext.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\VetBook.AgendamentoContext.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Infrastructure\\VetBook.AgendamentoContext.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\VetBook.AgendamentoContext.Infrastructure.csproj",
+              "RelativeToolTip": "src\\AgendamentoContext\\Infrastructure\\VetBook.AgendamentoContext.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T21:28:09.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VetBook.AgendamentoContext.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\VetBook.AgendamentoContext.Application.csproj",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\VetBook.AgendamentoContext.Application.csproj",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\VetBook.AgendamentoContext.Application.csproj",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\VetBook.AgendamentoContext.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T20:49:03.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AgendamentoMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\Mappings\\AgendamentoMappingProfile.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\Mappings\\AgendamentoMappingProfile.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\Mappings\\AgendamentoMappingProfile.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\Mappings\\AgendamentoMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:52:42.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AgendamentoUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoUnitOfWork.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoUnitOfWork.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:52:30.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AgendamentoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoDbContext.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoDbContext.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoDbContext.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Infrastructure\\Data\\AgendamentoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:52:29.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ConsultaDto.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\DTOs\\ConsultaDto.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\DTOs\\ConsultaDto.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\DTOs\\ConsultaDto.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\DTOs\\ConsultaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:52:37.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StatusConsulta.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\Enums\\StatusConsulta.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Domain\\Enums\\StatusConsulta.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\Enums\\StatusConsulta.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Domain\\Enums\\StatusConsulta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:52:20.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VetBook.AgendamentoContext.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\VetBook.AgendamentoContext.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Domain\\VetBook.AgendamentoContext.Domain.csproj",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\VetBook.AgendamentoContext.Domain.csproj",
+              "RelativeToolTip": "src\\AgendamentoContext\\Domain\\VetBook.AgendamentoContext.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-27T22:09:32.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Consulta.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\Entities\\Consulta.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Domain\\Entities\\Consulta.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Domain\\Entities\\Consulta.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Domain\\Entities\\Consulta.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:51:08.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VeterinarioValidator.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\VeterinarioContext\\Application\\Validators\\VeterinarioValidator.cs",
+              "RelativeDocumentMoniker": "src\\VeterinarioContext\\Application\\Validators\\VeterinarioValidator.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\VeterinarioContext\\Application\\Validators\\VeterinarioValidator.cs",
+              "RelativeToolTip": "src\\VeterinarioContext\\Application\\Validators\\VeterinarioValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:49:29.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ConsultaService.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\Services\\ConsultaService.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Application\\Services\\ConsultaService.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Application\\Services\\ConsultaService.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Application\\Services\\ConsultaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:41:45.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "src\\SharedKernel\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:07:51.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\Exceptions\\DomainException.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "src\\SharedKernel\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:08:17.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "src\\SharedKernel\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:08:56.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CadastroMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Mappings\\CadastroMappingProfile.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\Mappings\\CadastroMappingProfile.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Mappings\\CadastroMappingProfile.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\Mappings\\CadastroMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:00:34.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ConsultaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Repositories\\ConsultaRepository.cs",
+              "RelativeDocumentMoniker": "src\\AgendamentoContext\\Infrastructure\\Repositories\\ConsultaRepository.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\AgendamentoContext\\Infrastructure\\Repositories\\ConsultaRepository.cs",
+              "RelativeToolTip": "src\\AgendamentoContext\\Infrastructure\\Repositories\\ConsultaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T23:44:33.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CriarDonoUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\CriarDonoUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\UseCases\\Donos\\CriarDonoUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\CriarDonoUseCase.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\UseCases\\Donos\\CriarDonoUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T00:59:34.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ListarDonosUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\ListarDonosUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\UseCases\\Donos\\ListarDonosUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\ListarDonosUseCase.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\UseCases\\Donos\\ListarDonosUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T00:59:57.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RemoverDonoUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\RemoverDonoUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\UseCases\\Donos\\RemoverDonoUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\RemoverDonoUseCase.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\UseCases\\Donos\\RemoverDonoUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T00:59:59.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ConsultasController.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\ConsultasController.cs",
+              "RelativeDocumentMoniker": "src\\API\\Controllers\\ConsultasController.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\ConsultasController.cs",
+              "RelativeToolTip": "src\\API\\Controllers\\ConsultasController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:46:34.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAADoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:46:33.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "VeterinarioTests.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\tests\\Unit\\VeterinarioContext\\VeterinarioTests.cs",
+              "RelativeDocumentMoniker": "tests\\Unit\\VeterinarioContext\\VeterinarioTests.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\tests\\Unit\\VeterinarioContext\\VeterinarioTests.cs",
+              "RelativeToolTip": "tests\\Unit\\VeterinarioContext\\VeterinarioTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:37:59.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\API\\appsettings.json",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\appsettings.json",
+              "RelativeToolTip": "src\\API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-02T22:12:33.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Authentication\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "src\\API\\Authentication\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Authentication\\JwtSettings.cs",
+              "RelativeToolTip": "src\\API\\Authentication\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:09:11.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\ValueObjects\\Email.cs",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\ValueObjects\\Email.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\ValueObjects\\Email.cs",
+              "RelativeToolTip": "src\\SharedKernel\\ValueObjects\\Email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:08:04.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Cpf.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\ValueObjects\\Cpf.cs",
+              "RelativeDocumentMoniker": "src\\SharedKernel\\ValueObjects\\Cpf.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\SharedKernel\\ValueObjects\\Cpf.cs",
+              "RelativeToolTip": "src\\SharedKernel\\ValueObjects\\Cpf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:08:03.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\API\\Program.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Program.cs",
+              "RelativeToolTip": "src\\API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:28:00.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Middlewares\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\API\\Middlewares\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Middlewares\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "src\\API\\Middlewares\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:27:58.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DonosController.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\DonosController.cs",
+              "RelativeDocumentMoniker": "src\\API\\Controllers\\DonosController.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\DonosController.cs",
+              "RelativeToolTip": "src\\API\\Controllers\\DonosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:23:15.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Authentication\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "src\\API\\Authentication\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Authentication\\JwtTokenService.cs",
+              "RelativeToolTip": "src\\API\\Authentication\\JwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:44:13.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "src\\API\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\JwtSettings.cs",
+              "RelativeToolTip": "src\\API\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:44:12.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "VeterinariosController.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\VeterinariosController.cs",
+              "RelativeDocumentMoniker": "src\\API\\Controllers\\VeterinariosController.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\VeterinariosController.cs",
+              "RelativeToolTip": "src\\API\\Controllers\\VeterinariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:22:47.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PetsController.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\PetsController.cs",
+              "RelativeDocumentMoniker": "src\\API\\Controllers\\PetsController.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\PetsController.cs",
+              "RelativeToolTip": "src\\API\\Controllers\\PetsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:22:50.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "VetBook.API.csproj",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\VetBook.API.csproj",
+              "RelativeDocumentMoniker": "src\\API\\VetBook.API.csproj",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\VetBook.API.csproj",
+              "RelativeToolTip": "src\\API\\VetBook.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T21:22:45.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ClinicasController.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\ClinicasController.cs",
+              "RelativeDocumentMoniker": "src\\API\\Controllers\\ClinicasController.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\API\\Controllers\\ClinicasController.cs",
+              "RelativeToolTip": "src\\API\\Controllers\\ClinicasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T16:46:31.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "VetBook..F1384276.Up2Date",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook..F1384276.Up2Date",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook..F1384276.Up2Date",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook..F1384276.Up2Date",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook..F1384276.Up2Date",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-02T16:43:58.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "VetBook.CadastroContext.Application.csproj.nuget.g.targets",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\VetBook.CadastroContext.Application.csproj.nuget.g.targets",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\obj\\VetBook.CadastroContext.Application.csproj.nuget.g.targets",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\VetBook.CadastroContext.Application.csproj.nuget.g.targets",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\obj\\VetBook.CadastroContext.Application.csproj.nuget.g.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-05-30T01:30:21.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "PetService.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Services\\PetService.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\Services\\PetService.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Services\\PetService.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\Services\\PetService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:27:57.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": ".NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:27:34.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "VetBook.CadastroContext.Application.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook.CadastroContext.Application.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook.CadastroContext.Application.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook.CadastroContext.Application.AssemblyInfo.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\obj\\Debug\\net8.0\\VetBook.CadastroContext.Application.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:27:21.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AtualizarDonoUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\AtualizarDonoUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\UseCases\\Donos\\AtualizarDonoUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Donos\\AtualizarDonoUseCase.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\UseCases\\Donos\\AtualizarDonoUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:00:09.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AtualizarPetUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Pets\\AtualizarPetUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\UseCases\\Pets\\AtualizarPetUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Pets\\AtualizarPetUseCase.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\UseCases\\Pets\\AtualizarPetUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:00:07.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DonoService.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Services\\DonoService.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\Services\\DonoService.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\Services\\DonoService.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\Services\\DonoService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T00:57:41.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CriarPetUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Pets\\CriarPetUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\UseCases\\Pets\\CriarPetUseCase.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\UseCases\\Pets\\CriarPetUseCase.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\UseCases\\Pets\\CriarPetUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:00:06.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IDonoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Domain\\Interfaces\\IDonoRepository.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Domain\\Interfaces\\IDonoRepository.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Domain\\Interfaces\\IDonoRepository.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Domain\\Interfaces\\IDonoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T22:10:12.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PetDto.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\DTOs\\PetDto.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\DTOs\\PetDto.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\DTOs\\PetDto.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\DTOs\\PetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T22:10:01.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "DonoDto.cs",
+              "DocumentMoniker": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\DTOs\\DonoDto.cs",
+              "RelativeDocumentMoniker": "src\\CadastroContext\\Application\\DTOs\\DonoDto.cs",
+              "ToolTip": "C:\\Users\\thaua\\OneDrive\\Documentos\\Claude\\Projects\\VetBook\\backend\\src\\CadastroContext\\Application\\DTOs\\DonoDto.cs",
+              "RelativeToolTip": "src\\CadastroContext\\Application\\DTOs\\DonoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T22:09:53.156Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1379,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
