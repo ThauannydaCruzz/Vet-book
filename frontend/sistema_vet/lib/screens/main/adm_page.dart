@@ -263,45 +263,45 @@ class _AdminDashboardState extends State<_AdminDashboard>
     );
   }
 
-  Widget _buildHeader() {
-    return Container(
-      color: AppColors.primary,
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-      child: Row(children: [
-        const Icon(Icons.admin_panel_settings, color: Colors.white, size: 22),
-        const SizedBox(width: 10),
-        Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          const Text('Painel Admin',
-              style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 15)),
-          if (_adminUser != null)
-            Text('Logado como: $_adminUser',
-                style: TextStyle(color: Colors.white.withValues(alpha: 0.8), fontSize: 12)),
-        ])),
-        TextButton.icon(
-          onPressed: () async {
-            final ok = await showDialog<bool>(
-              context: context,
-              builder: (ctx) => AlertDialog(
-                title: const Text('Sair do Admin'),
-                content: const Text('Deseja encerrar a sessao de administrador?'),
-                actions: [
-                  TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Cancelar')),
-                  ElevatedButton(
-                    style: ElevatedButton.styleFrom(backgroundColor: AppColors.error),
-                    onPressed: () => Navigator.pop(ctx, true),
-                    child: const Text('Sair', style: TextStyle(color: Colors.white)),
-                  ),
-                ],
-              ),
-            );
-            if (ok == true) await widget.onLogout();
-          },
-          icon: const Icon(Icons.logout, color: Colors.white, size: 18),
-          label: const Text('Sair', style: TextStyle(color: Colors.white)),
-        ),
-      ]),
+  Future<void> _logout() async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Sair do Admin'),
+        content: const Text('Deseja encerrar a sessao de administrador?'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Cancelar')),
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(backgroundColor: AppColors.error),
+            onPressed: () => Navigator.pop(ctx, true),
+            child: const Text('Sair', style: TextStyle(color: Colors.white)),
+          ),
+        ],
+      ),
     );
+    if (ok == true) await widget.onLogout();
   }
+
+  Widget _buildHeader() => Container(
+    color: AppColors.primary,
+    padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+    child: Row(children: [
+      const Icon(Icons.admin_panel_settings, color: Colors.white, size: 22),
+      const SizedBox(width: 10),
+      Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        const Text('Painel Admin',
+            style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 15)),
+        if (_adminUser != null)
+          Text('Logado como: $_adminUser',
+              style: TextStyle(color: Colors.white.withValues(alpha: 0.8), fontSize: 12)),
+      ])),
+      TextButton.icon(
+        onPressed: _logout,
+        icon: const Icon(Icons.logout, color: Colors.white, size: 18),
+        label: const Text('Sair', style: TextStyle(color: Colors.white)),
+      ),
+    ]),
+  );
 
   Widget _buildTabBar() {
     return Container(
@@ -320,28 +320,39 @@ class _AdminDashboardState extends State<_AdminDashboard>
     );
   }
 
-  Widget _buildClinicas() {
-    return Stack(children: [
-      _bgLogo(),
-      if (_loadCli)
-        const Center(child: CircularProgressIndicator(color: AppColors.primary))
-      else if (_erroCli != null)
-        _erroWidget(_erroCli!, _loadClinicas)
-      else
-        RefreshIndicator(
-          onRefresh: _loadClinicas,
-          color: AppColors.primary,
-          child: ListView(padding: const EdgeInsets.all(16), children: [
-            _sectionHeader('CLINICAS', _clinicas.length, _novaClinica),
-            const SizedBox(height: 12),
-            if (_clinicas.isEmpty)
-              _emptyState('Nenhuma clinica cadastrada.')
-            else
-              ..._clinicas.map((c) => _clinicaCard(c)),
-          ]),
-        ),
-    ]);
-  }
+  Widget _buildTab({
+    required bool loading,
+    required String? erro,
+    required Future<void> Function() onRefresh,
+    required String header,
+    required int count,
+    VoidCallback? onAdd,
+    required List<Widget> items,
+    required String emptyMsg,
+  }) => Stack(children: [
+    _bgLogo(),
+    if (loading)
+      const Center(child: CircularProgressIndicator(color: AppColors.primary))
+    else if (erro != null)
+      _erroWidget(erro, onRefresh)
+    else
+      RefreshIndicator(
+        onRefresh: onRefresh,
+        color: AppColors.primary,
+        child: ListView(padding: const EdgeInsets.all(16), children: [
+          _sectionHeader(header, count, onAdd),
+          const SizedBox(height: 12),
+          if (items.isEmpty) _emptyState(emptyMsg) else ...items,
+        ]),
+      ),
+  ]);
+
+  Widget _buildClinicas() => _buildTab(
+    loading: _loadCli, erro: _erroCli, onRefresh: _loadClinicas,
+    header: 'CLINICAS', count: _clinicas.length, onAdd: _novaClinica,
+    items: _clinicas.map(_clinicaCard).toList(),
+    emptyMsg: 'Nenhuma clinica cadastrada.',
+  );
 
   Widget _clinicaCard(ClinicaModel c) {
     return Container(
@@ -460,28 +471,12 @@ class _AdminDashboardState extends State<_AdminDashboard>
     );
   }
 
-  Widget _buildVets() {
-    return Stack(children: [
-      _bgLogo(),
-      if (_loadVet)
-        const Center(child: CircularProgressIndicator(color: AppColors.primary))
-      else if (_erroVet != null)
-        _erroWidget(_erroVet!, _loadVets)
-      else
-        RefreshIndicator(
-          onRefresh: _loadVets,
-          color: AppColors.primary,
-          child: ListView(padding: const EdgeInsets.all(16), children: [
-            _sectionHeader('VETERINARIOS', _vets.length, _novoVet),
-            const SizedBox(height: 12),
-            if (_vets.isEmpty)
-              _emptyState('Nenhum veterinario cadastrado.')
-            else
-              ..._vets.map((v) => _vetCard(v)),
-          ]),
-        ),
-    ]);
-  }
+  Widget _buildVets() => _buildTab(
+    loading: _loadVet, erro: _erroVet, onRefresh: _loadVets,
+    header: 'VETERINARIOS', count: _vets.length, onAdd: _novoVet,
+    items: _vets.map(_vetCard).toList(),
+    emptyMsg: 'Nenhum veterinario cadastrado.',
+  );
 
   Widget _vetCard(VeterinarioModel v) {
     return Container(
@@ -666,28 +661,12 @@ class _AdminDashboardState extends State<_AdminDashboard>
     );
   }
 
-  Widget _buildDonos() {
-    return Stack(children: [
-      _bgLogo(),
-      if (_loadDon)
-        const Center(child: CircularProgressIndicator(color: AppColors.primary))
-      else if (_erroDon != null)
-        _erroWidget(_erroDon!, _loadDonos)
-      else
-        RefreshIndicator(
-          onRefresh: _loadDonos,
-          color: AppColors.primary,
-          child: ListView(padding: const EdgeInsets.all(16), children: [
-            _sectionHeader('TUTORES / DONOS', _donos.length, null),
-            const SizedBox(height: 12),
-            if (_donos.isEmpty)
-              _emptyState('Nenhum tutor cadastrado.')
-            else
-              ..._donos.map((d) => _donoCard(d)),
-          ]),
-        ),
-    ]);
-  }
+  Widget _buildDonos() => _buildTab(
+    loading: _loadDon, erro: _erroDon, onRefresh: _loadDonos,
+    header: 'TUTORES / DONOS', count: _donos.length,
+    items: _donos.map(_donoCard).toList(),
+    emptyMsg: 'Nenhum tutor cadastrado.',
+  );
 
   Widget _donoCard(DonoModel d) {
     return Container(

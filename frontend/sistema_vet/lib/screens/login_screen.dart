@@ -15,9 +15,9 @@ class _LoginScreenState extends State<LoginScreen> {
   final _cpfCtrl   = TextEditingController();
   final _senhaCtrl = TextEditingController();
 
-  bool _loading = false; // Controla o estado de carregamento do botão "Entrar"
-  bool _obscure = true;  // Controla se a senha está oculta ou visível
-  String? _error;        // Mensagem de erro exibida ao usuário (null = nenhum erro)
+  bool _loading = false;
+  bool _obscure = true;
+  String? _error;
 
   @override
   void dispose() {

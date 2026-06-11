@@ -20,8 +20,9 @@ public class RemoverPetUseCase
         var pet = await _repository.ObterPorIdAsync(id, ct)
             ?? throw new NotFoundException("Pet", id);
 
-        if (await _repository.PossuiConsultasFuturasAsync(id, ct))
-            throw new DomainException("Nao e possivel remover um pet que possui consultas futuras agendadas.");
+        var possuiConsultas = await _repository.PossuiConsultasFuturasAsync(id, ct);
+        if (possuiConsultas)
+            throw new DomainException("Nao e possivel remover um pet com consultas futuras agendadas.");
 
         _repository.Remover(pet);
         await _unitOfWork.CommitAsync(ct);

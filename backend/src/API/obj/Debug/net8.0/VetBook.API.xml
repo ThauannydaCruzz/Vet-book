@@ -4,5 +4,23 @@
         <name>VetBook.API</name>
     </assembly>
     <members>
+        <member name="M:VetBook.API.Controllers.AuthController.Login(VetBook.API.Controllers.LoginRequest,System.Threading.CancellationToken)">
+            <summary>Login unificado — aceita dono (CPF) ou administrador</summary>
+        </member>
+        <member name="M:VetBook.API.Controllers.AuthController.Me">
+            <summary>Valida o token JWT atual</summary>
+        </member>
+        <member name="M:VetBook.API.Controllers.ClinicasController.ListarAtivas(System.Threading.CancellationToken)">
+            <summary>Lista clínicas ativas (público — sem autenticação)</summary>
+        </member>
+        <member name="M:VetBook.API.Controllers.ClinicasController.Listar(System.Int32,System.Int32,System.String,System.Threading.CancellationToken)">
+            <summary>Lista todas as clínicas com paginação (Admin)</summary>
+        </member>
+        <member name="M:VetBook.API.Controllers.ClinicasController.Criar(VetBook.VeterinarioContext.Application.DTOs.CreateClinicaRequest,System.Threading.CancellationToken)">
+            <summary>Cria nova clínica (Admin)</summary>
+        </member>
+        <member name="M:VetBook.API.Controllers.ClinicasController.Remover(System.Guid,System.Threading.CancellationToken)">
+            <summary>Remove clínica (Admin)</summary>
+        </member>
     </members>
 </doc>

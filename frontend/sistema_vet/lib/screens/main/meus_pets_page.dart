@@ -33,13 +33,9 @@ class _MeusPetsPageState extends State<MeusPetsPage> {
   Future<void> _load() async {
     setState(() { _loading = true; _error = null; });
     try {
-      List<PetModel> pets;
-      if (_isDono && _donoId != null) {
-        pets = await PetService.listarPorDono(_donoId!);
-      } else {
-        final result = await PetService.listar(pageSize: 50);
-        pets = result.items;
-      }
+      final pets = _isDono && _donoId != null
+          ? await PetService.listarPorDono(_donoId!)
+          : (await PetService.listar(pageSize: 50)).items;
       if (mounted) setState(() { _pets = pets; _loading = false; });
     } catch (e) {
       if (mounted) setState(() { _error = e.toString(); _loading = false; });
@@ -103,7 +99,7 @@ class _MeusPetsPageState extends State<MeusPetsPage> {
                     idade:   int.tryParse(idadeCtrl.text) ?? 1,
                     peso:    double.tryParse(pesoCtrl.text.replaceAll(',', '.')) ?? 1.0,
                     sexo:    sexo,
-                    donoId:  _donoId ?? '', // ← preenchido automaticamente
+                    donoId:  _donoId ?? '',
                   ));
                   if (ctx.mounted) Navigator.pop(ctx);
                   _load();

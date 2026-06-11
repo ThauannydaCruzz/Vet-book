@@ -1,0 +1,723 @@
+2026-06-11 00:01:41.687 -03:00 [INF] Application is shutting down...
+2026-06-11 00:01:48.786 -03:00 [INF] Iniciando VetBook API com Supabase PostgreSQL...
+2026-06-11 00:01:50.328 -03:00 [INF] Conexao com Supabase PostgreSQL estabelecida com sucesso.
+2026-06-11 00:01:50.451 -03:00 [INF] VetBook API iniciada com sucesso.
+2026-06-11 00:01:50.474 -03:00 [INF] User profile is available. Using 'C:\Users\thaua\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-11 00:01:50.577 -03:00 [INF] Now listening on: http://localhost:5000
+2026-06-11 00:01:50.604 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-11 00:01:50.605 -03:00 [INF] Hosting environment: Production
+2026-06-11 00:01:50.606 -03:00 [INF] Content root path: C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\API
+2026-06-11 00:01:52.619 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 44
+2026-06-11 00:01:52.774 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:01:52.826 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VetBook.API.Controllers.LoginRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.AuthController (VetBook.API).
+2026-06-11 00:01:54.466 -03:00 [INF] Executed DbCommand (140ms) [Parameters=[@__cleaned_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Donos" AS d
+WHERE d."Cpf" = @__cleaned_0
+LIMIT 1
+2026-06-11 00:01:54.553 -03:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:01:54.599 -03:00 [INF] Executed action VetBook.API.Controllers.AuthController.Login (VetBook.API) in 1761.6625ms
+2026-06-11 00:01:54.605 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:01:54.611 -03:00 [INF] HTTP POST /api/auth/login responded 401 in 1885.5400 ms
+2026-06-11 00:01:54.631 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 401 null application/json; charset=utf-8 2015.5775ms
+2026-06-11 00:01:56.121 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 44
+2026-06-11 00:01:56.137 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:01:56.139 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VetBook.API.Controllers.LoginRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.AuthController (VetBook.API).
+2026-06-11 00:01:56.329 -03:00 [INF] Executed DbCommand (19ms) [Parameters=[@__cleaned_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Donos" AS d
+WHERE d."Cpf" = @__cleaned_0
+LIMIT 1
+2026-06-11 00:01:56.337 -03:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:01:56.342 -03:00 [INF] Executed action VetBook.API.Controllers.AuthController.Login (VetBook.API) in 197.4005ms
+2026-06-11 00:01:56.346 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:01:56.349 -03:00 [INF] HTTP POST /api/auth/login responded 401 in 214.3370 ms
+2026-06-11 00:01:56.356 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 401 null application/json; charset=utf-8 234.9886ms
+2026-06-11 00:04:45.145 -03:00 [INF] Application is shutting down...
+2026-06-11 00:04:52.671 -03:00 [INF] Iniciando VetBook API com Supabase PostgreSQL...
+2026-06-11 00:04:54.380 -03:00 [INF] Conexao com Supabase PostgreSQL estabelecida com sucesso.
+2026-06-11 00:04:54.472 -03:00 [INF] VetBook API iniciada com sucesso.
+2026-06-11 00:04:54.498 -03:00 [INF] User profile is available. Using 'C:\Users\thaua\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-11 00:04:54.609 -03:00 [INF] Now listening on: http://localhost:5000
+2026-06-11 00:04:54.613 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-11 00:04:54.616 -03:00 [INF] Hosting environment: Production
+2026-06-11 00:04:54.618 -03:00 [INF] Content root path: C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\API
+2026-06-11 00:04:55.915 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 44
+2026-06-11 00:04:56.054 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:04:56.095 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VetBook.API.Controllers.LoginRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.AuthController (VetBook.API).
+2026-06-11 00:04:57.332 -03:00 [INF] Executed DbCommand (124ms) [Parameters=[@__cleaned_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Donos" AS d
+WHERE d."Cpf" = @__cleaned_0
+LIMIT 1
+2026-06-11 00:04:57.405 -03:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:04:57.444 -03:00 [INF] Executed action VetBook.API.Controllers.AuthController.Login (VetBook.API) in 1336.8831ms
+2026-06-11 00:04:57.450 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:04:57.457 -03:00 [INF] HTTP POST /api/auth/login responded 401 in 1450.5327 ms
+2026-06-11 00:04:57.474 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 401 null application/json; charset=utf-8 1562.7025ms
+2026-06-11 00:05:36.513 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/donos - application/json 127
+2026-06-11 00:05:36.600 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.DonosController.Criar (VetBook.API)'
+2026-06-11 00:05:36.634 -03:00 [INF] Route matched with {action = "Criar", controller = "Donos"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Criar(VetBook.CadastroContext.Application.DTOs.CreateDonoRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.DonosController (VetBook.API).
+2026-06-11 00:05:37.115 -03:00 [INF] Executed DbCommand (19ms) [Parameters=[@__cleaned_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Donos" AS d
+    WHERE d."Cpf" = @__cleaned_0)
+2026-06-11 00:05:41.495 -03:00 [INF] Executed action VetBook.API.Controllers.DonosController.Criar (VetBook.API) in 4849.4504ms
+2026-06-11 00:05:41.499 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.DonosController.Criar (VetBook.API)'
+2026-06-11 00:05:41.502 -03:00 [ERR] HTTP POST /api/donos responded 500 in 4916.2952 ms
+VetBook.SharedKernel.Exceptions.DomainException: CPF inválido.
+   at VetBook.SharedKernel.ValueObjects.Cpf.Criar(String cpf) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\SharedKernel\ValueObjects\Cpf.cs:line 15
+   at VetBook.CadastroContext.Domain.Entities.Dono.Criar(String nome, String cpf, String email, String telefone, String endereco, String senhaHash) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\CadastroContext\Domain\Entities\Dono.cs:line 45
+   at VetBook.CadastroContext.Application.UseCases.Donos.CriarDonoUseCase.ExecuteAsync(CreateDonoRequest request, CancellationToken ct) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\CadastroContext\Application\UseCases\Donos\CriarDonoUseCase.cs:line 32
+   at VetBook.API.Controllers.DonosController.Criar(CreateDonoRequest request, CancellationToken ct) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\API\Controllers\DonosController.cs:line 50
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-06-11 00:05:41.663 -03:00 [ERR] Erro nao tratado: CPF inválido.
+VetBook.SharedKernel.Exceptions.DomainException: CPF inválido.
+   at VetBook.SharedKernel.ValueObjects.Cpf.Criar(String cpf) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\SharedKernel\ValueObjects\Cpf.cs:line 15
+   at VetBook.CadastroContext.Domain.Entities.Dono.Criar(String nome, String cpf, String email, String telefone, String endereco, String senhaHash) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\CadastroContext\Domain\Entities\Dono.cs:line 45
+   at VetBook.CadastroContext.Application.UseCases.Donos.CriarDonoUseCase.ExecuteAsync(CreateDonoRequest request, CancellationToken ct) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\CadastroContext\Application\UseCases\Donos\CriarDonoUseCase.cs:line 32
+   at VetBook.API.Controllers.DonosController.Criar(CreateDonoRequest request, CancellationToken ct) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\API\Controllers\DonosController.cs:line 50
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at VetBook.API.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\API\Middlewares\GlobalExceptionMiddleware.cs:line 24
+2026-06-11 00:05:41.690 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/donos - 400 null application/json 5177.0135ms
+2026-06-11 00:05:50.398 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/donos - application/json 127
+2026-06-11 00:05:50.500 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.DonosController.Criar (VetBook.API)'
+2026-06-11 00:05:50.503 -03:00 [INF] Route matched with {action = "Criar", controller = "Donos"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Criar(VetBook.CadastroContext.Application.DTOs.CreateDonoRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.DonosController (VetBook.API).
+2026-06-11 00:05:50.555 -03:00 [INF] Executed DbCommand (20ms) [Parameters=[@__cleaned_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Donos" AS d
+    WHERE d."Cpf" = @__cleaned_0)
+2026-06-11 00:05:51.887 -03:00 [INF] Executed DbCommand (39ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = DateTime), @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Donos" ("Id", "Cpf", "DataAtualizacao", "DataCadastro", "Email", "Endereco", "Nome", "SenhaHash", "Telefone")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+2026-06-11 00:05:52.011 -03:00 [INF] Dono criado: "8389851a-e015-4c7c-bea1-16196957743b" - teste
+2026-06-11 00:05:52.034 -03:00 [INF] Executing CreatedAtActionResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.CadastroContext.Application.DTOs.DonoResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:05:52.149 -03:00 [INF] Executed action VetBook.API.Controllers.DonosController.Criar (VetBook.API) in 1640.2025ms
+2026-06-11 00:05:52.154 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.DonosController.Criar (VetBook.API)'
+2026-06-11 00:05:52.159 -03:00 [INF] HTTP POST /api/donos responded 201 in 1667.1634 ms
+2026-06-11 00:05:52.167 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/donos - 201 null application/json; charset=utf-8 1781.6602ms
+2026-06-11 00:05:52.178 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 44
+2026-06-11 00:05:52.210 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:05:52.215 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VetBook.API.Controllers.LoginRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.AuthController (VetBook.API).
+2026-06-11 00:05:52.262 -03:00 [INF] Executed DbCommand (29ms) [Parameters=[@__cleaned_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Donos" AS d
+WHERE d."Cpf" = @__cleaned_0
+LIMIT 1
+2026-06-11 00:05:53.040 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:05:53.047 -03:00 [INF] Executed action VetBook.API.Controllers.AuthController.Login (VetBook.API) in 826.4858ms
+2026-06-11 00:05:53.050 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:05:53.052 -03:00 [INF] HTTP POST /api/auth/login responded 200 in 844.5205 ms
+2026-06-11 00:05:53.058 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 880.1542ms
+2026-06-11 00:05:53.430 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:05:53.430 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:05:53.432 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:05:53.709 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:05:53.709 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:05:53.709 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:05:53.736 -03:00 [INF] Route matched with {action = "ObterPorDono", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ObterPorDono(System.Guid, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:05:53.747 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:05:53.748 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:05:53.869 -03:00 [INF] Executed DbCommand (20ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:05:54.167 -03:00 [INF] Executed DbCommand (22ms) [Parameters=[@__donoId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."DataAtualizacao", p."DataCadastro", p."DonoId", p."Especie", p."Idade", p."Nome", p."Observacoes", p."Peso", p."Raca", p."Sexo", d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Pets" AS p
+INNER JOIN "Donos" AS d ON p."DonoId" = d."Id"
+WHERE p."DonoId" = @__donoId_0
+ORDER BY p."Nome"
+2026-06-11 00:05:54.267 -03:00 [INF] Executed DbCommand (32ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:05:54.747 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:05:54.987 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API) in 1240.927ms
+2026-06-11 00:05:55.104 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:05:55.113 -03:00 [INF] HTTP GET /api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b responded 200 in 1665.8476 ms
+2026-06-11 00:05:55.121 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 1689.4164ms
+2026-06-11 00:05:55.365 -03:00 [INF] Executed DbCommand (555ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:05:55.366 -03:00 [INF] Executed DbCommand (556ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:05:55.520 -03:00 [INF] Executed DbCommand (29ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:05:55.521 -03:00 [INF] Executed DbCommand (31ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:05:55.610 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:05:55.610 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:05:55.728 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 1959.2411ms
+2026-06-11 00:05:55.728 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 1975.9848ms
+2026-06-11 00:05:55.833 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:05:55.837 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:05:55.838 -03:00 [INF] HTTP GET /api/consultas responded 200 in 2390.8935 ms
+2026-06-11 00:05:55.841 -03:00 [INF] HTTP GET /api/consultas responded 200 in 2394.5137 ms
+2026-06-11 00:05:55.864 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 2432.9826ms
+2026-06-11 00:05:55.852 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 2420.3208ms
+2026-06-11 00:05:58.355 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/clinicas/ativas - application/json null
+2026-06-11 00:05:58.360 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/veterinarios/ativos - application/json null
+2026-06-11 00:05:58.362 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:05:58.392 -03:00 [INF] HTTP GET /api/clinicas/ativas responded 404 in 1.0698 ms
+2026-06-11 00:05:58.397 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API)'
+2026-06-11 00:05:58.400 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:05:58.416 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/clinicas/ativas - 404 0 null 50.775ms
+2026-06-11 00:05:58.464 -03:00 [INF] Route matched with {action = "ListarAtivos", controller = "Veterinarios"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListarAtivos(System.Threading.CancellationToken) on controller VetBook.API.Controllers.VeterinariosController (VetBook.API).
+2026-06-11 00:05:58.499 -03:00 [INF] Route matched with {action = "ObterPorDono", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ObterPorDono(System.Guid, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:05:58.509 -03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/api/clinicas/ativas, Response status code: 404
+2026-06-11 00:05:58.670 -03:00 [INF] Executed DbCommand (31ms) [Parameters=[@__donoId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."DataAtualizacao", p."DataCadastro", p."DonoId", p."Especie", p."Idade", p."Nome", p."Observacoes", p."Peso", p."Raca", p."Sexo", d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Pets" AS p
+INNER JOIN "Donos" AS d ON p."DonoId" = d."Id"
+WHERE p."DonoId" = @__donoId_0
+ORDER BY p."Nome"
+2026-06-11 00:05:58.742 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:05:58.750 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API) in 133.0215ms
+2026-06-11 00:05:58.759 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:05:58.853 -03:00 [INF] HTTP GET /api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b responded 200 in 454.3415 ms
+2026-06-11 00:05:58.860 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 497.5846ms
+2026-06-11 00:05:58.947 -03:00 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT v."Id", v."Ativo", v."ClinicaId", v."Crmv", v."DataAtualizacao", v."DataCadastro", v."Email", v."Especialidade", v."Nome", v."Telefone", c."Id", c."Ativo", c."DataAtualizacao", c."DataCadastro", c."Email", c."Endereco", c."Nome", c."Telefone"
+FROM "Veterinarios" AS v
+LEFT JOIN "Clinicas" AS c ON v."ClinicaId" = c."Id"
+WHERE v."Ativo"
+ORDER BY v."Nome"
+2026-06-11 00:05:59.091 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.VeterinarioContext.Application.DTOs.VeterinarioResponse, VetBook.VeterinarioContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:05:59.145 -03:00 [INF] Executed action VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API) in 631.5004ms
+2026-06-11 00:05:59.222 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API)'
+2026-06-11 00:05:59.229 -03:00 [INF] HTTP GET /api/veterinarios/ativos responded 200 in 833.8467 ms
+2026-06-11 00:05:59.235 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/veterinarios/ativos - 200 null application/json; charset=utf-8 874.9589ms
+2026-06-11 00:09:13.726 -03:00 [INF] Application is shutting down...
+2026-06-11 00:09:21.924 -03:00 [INF] Iniciando VetBook API com Supabase PostgreSQL...
+2026-06-11 00:09:24.081 -03:00 [INF] Conexao com Supabase PostgreSQL estabelecida com sucesso.
+2026-06-11 00:09:24.227 -03:00 [INF] VetBook API iniciada com sucesso.
+2026-06-11 00:09:24.260 -03:00 [INF] User profile is available. Using 'C:\Users\thaua\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-11 00:09:24.376 -03:00 [INF] Now listening on: http://localhost:5000
+2026-06-11 00:09:24.383 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-11 00:09:24.385 -03:00 [INF] Hosting environment: Production
+2026-06-11 00:09:24.389 -03:00 [INF] Content root path: C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\API
+2026-06-11 00:09:29.455 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:09:29.457 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:09:32.319 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/clinicas/ativas - application/json null
+2026-06-11 00:09:32.825 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/veterinarios/ativos - application/json null
+2026-06-11 00:09:33.301 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:09:40.176 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ClinicasController.ListarAtivas (VetBook.API)'
+2026-06-11 00:09:40.176 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:09:40.176 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:09:40.176 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API)'
+2026-06-11 00:09:41.038 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:09:41.148 -03:00 [INF] Route matched with {action = "ListarAtivas", controller = "Clinicas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListarAtivas(System.Threading.CancellationToken) on controller VetBook.API.Controllers.ClinicasController (VetBook.API).
+2026-06-11 00:09:41.167 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:09:41.168 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:09:41.176 -03:00 [INF] Route matched with {action = "ListarAtivos", controller = "Veterinarios"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListarAtivos(System.Threading.CancellationToken) on controller VetBook.API.Controllers.VeterinariosController (VetBook.API).
+2026-06-11 00:09:41.181 -03:00 [INF] Route matched with {action = "ObterPorDono", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ObterPorDono(System.Guid, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:09:44.991 -03:00 [INF] Executed DbCommand (301ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Ativo", c."DataAtualizacao", c."DataCadastro", c."Email", c."Endereco", c."Nome", c."Telefone"
+FROM "Clinicas" AS c
+WHERE c."Ativo"
+ORDER BY c."Nome"
+2026-06-11 00:09:44.992 -03:00 [INF] Executed DbCommand (300ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT v."Id", v."Ativo", v."ClinicaId", v."Crmv", v."DataAtualizacao", v."DataCadastro", v."Email", v."Especialidade", v."Nome", v."Telefone", c."Id", c."Ativo", c."DataAtualizacao", c."DataCadastro", c."Email", c."Endereco", c."Nome", c."Telefone"
+FROM "Veterinarios" AS v
+LEFT JOIN "Clinicas" AS c ON v."ClinicaId" = c."Id"
+WHERE v."Ativo"
+ORDER BY v."Nome"
+2026-06-11 00:09:44.999 -03:00 [INF] Executed DbCommand (389ms) [Parameters=[@__donoId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."DataAtualizacao", p."DataCadastro", p."DonoId", p."Especie", p."Idade", p."Nome", p."Observacoes", p."Peso", p."Raca", p."Sexo", d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Pets" AS p
+INNER JOIN "Donos" AS d ON p."DonoId" = d."Id"
+WHERE p."DonoId" = @__donoId_0
+ORDER BY p."Nome"
+2026-06-11 00:09:44.999 -03:00 [INF] Executed DbCommand (390ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:09:45.000 -03:00 [INF] Executed DbCommand (393ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:09:46.726 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:09:46.990 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.List`1[[VetBook.VeterinarioContext.Application.DTOs.ClinicaResponse, VetBook.VeterinarioContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:09:47.133 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.VeterinarioContext.Application.DTOs.VeterinarioResponse, VetBook.VeterinarioContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:09:47.297 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API) in 6050.1053ms
+2026-06-11 00:09:47.299 -03:00 [INF] Executed action VetBook.API.Controllers.ClinicasController.ListarAtivas (VetBook.API) in 6110.5635ms
+2026-06-11 00:09:47.314 -03:00 [INF] Executed action VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API) in 6102.9406ms
+2026-06-11 00:09:47.333 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:09:47.336 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ClinicasController.ListarAtivas (VetBook.API)'
+2026-06-11 00:09:47.346 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API)'
+2026-06-11 00:09:47.363 -03:00 [INF] HTTP GET /api/clinicas/ativas responded 200 in 9595.0036 ms
+2026-06-11 00:09:47.363 -03:00 [INF] HTTP GET /api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b responded 200 in 6322.8046 ms
+2026-06-11 00:09:47.365 -03:00 [INF] HTTP GET /api/veterinarios/ativos responded 200 in 8235.3144 ms
+2026-06-11 00:09:47.389 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/clinicas/ativas - 200 null application/json; charset=utf-8 15067.2242ms
+2026-06-11 00:09:47.396 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 14094.4379ms
+2026-06-11 00:09:47.403 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/veterinarios/ativos - 200 null application/json; charset=utf-8 14578.1442ms
+2026-06-11 00:09:47.619 -03:00 [INF] Executed DbCommand (237ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:09:47.620 -03:00 [INF] Executed DbCommand (238ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:09:47.786 -03:00 [INF] Executed DbCommand (22ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:09:47.786 -03:00 [INF] Executed DbCommand (23ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:09:47.804 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:09:47.804 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:09:47.818 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 6621.52ms
+2026-06-11 00:09:47.818 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 6619.4009ms
+2026-06-11 00:09:47.823 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:09:47.826 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:09:47.828 -03:00 [INF] HTTP GET /api/consultas responded 200 in 10116.4671 ms
+2026-06-11 00:09:47.830 -03:00 [INF] HTTP GET /api/consultas responded 200 in 10121.6863 ms
+2026-06-11 00:09:47.842 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 18399.4091ms
+2026-06-11 00:09:47.842 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 18410.2834ms
+2026-06-11 00:10:05.048 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:10:05.050 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:10:05.101 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:10:05.261 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:10:05.249 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:10:06.256 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:10:06.499 -03:00 [INF] Executed DbCommand (27ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:10:06.617 -03:00 [INF] Executed DbCommand (21ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:10:06.633 -03:00 [INF] Executed DbCommand (22ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:10:06.647 -03:00 [INF] Executed DbCommand (17ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:10:06.762 -03:00 [INF] Executed DbCommand (24ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:10:06.770 -03:00 [INF] Executed DbCommand (25ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:10:06.819 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:10:06.811 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:10:06.849 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 329.6222ms
+2026-06-11 00:10:06.851 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 605.6937ms
+2026-06-11 00:10:06.853 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:10:06.855 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:10:06.859 -03:00 [INF] HTTP GET /api/consultas responded 200 in 1616.1456 ms
+2026-06-11 00:10:06.861 -03:00 [INF] HTTP GET /api/consultas responded 200 in 1769.5267 ms
+2026-06-11 00:10:06.871 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 1820.1313ms
+2026-06-11 00:10:06.880 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 1832.1843ms
+2026-06-11 00:10:21.358 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/pets - application/json 137
+2026-06-11 00:10:21.834 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.Criar (VetBook.API)'
+2026-06-11 00:10:21.871 -03:00 [INF] Route matched with {action = "Criar", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Criar(VetBook.CadastroContext.Application.DTOs.CreatePetRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:10:22.068 -03:00 [INF] Executed DbCommand (27ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Donos" AS d
+WHERE d."Id" = @__id_0
+LIMIT 1
+2026-06-11 00:10:23.114 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/pets - application/json 137
+2026-06-11 00:10:23.135 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.Criar (VetBook.API)'
+2026-06-11 00:10:23.141 -03:00 [INF] Route matched with {action = "Criar", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Criar(VetBook.CadastroContext.Application.DTOs.CreatePetRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:10:23.196 -03:00 [INF] Executed DbCommand (21ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Donos" AS d
+WHERE d."Id" = @__id_0
+LIMIT 1
+2026-06-11 00:10:23.314 -03:00 [INF] Executed DbCommand (60ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Guid), @p4='?', @p5='?' (DbType = Int32), @p6='?', @p7='?', @p8='?' (DbType = Decimal), @p9='?', @p10='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Pets" ("Id", "DataAtualizacao", "DataCadastro", "DonoId", "Especie", "Idade", "Nome", "Observacoes", "Peso", "Raca", "Sexo")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-06-11 00:10:23.314 -03:00 [INF] Executed DbCommand (60ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Guid), @p4='?', @p5='?' (DbType = Int32), @p6='?', @p7='?', @p8='?' (DbType = Decimal), @p9='?', @p10='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Pets" ("Id", "DataAtualizacao", "DataCadastro", "DonoId", "Especie", "Idade", "Nome", "Observacoes", "Peso", "Raca", "Sexo")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+2026-06-11 00:10:23.369 -03:00 [INF] Pet criado: "abd1b496-b7b4-489c-9a15-114ae72b8d22" - aa
+2026-06-11 00:10:23.369 -03:00 [INF] Pet criado: "75f69cf7-0fda-47f7-a918-681ab9554f0f" - aa
+2026-06-11 00:10:23.377 -03:00 [INF] Executing CreatedAtActionResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:10:23.380 -03:00 [INF] Executing CreatedAtActionResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:10:23.466 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.Criar (VetBook.API) in 1583.1425ms
+2026-06-11 00:10:23.466 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.Criar (VetBook.API) in 317.8934ms
+2026-06-11 00:10:23.469 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.Criar (VetBook.API)'
+2026-06-11 00:10:23.473 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.Criar (VetBook.API)'
+2026-06-11 00:10:23.477 -03:00 [INF] HTTP POST /api/pets responded 201 in 1657.5459 ms
+2026-06-11 00:10:23.481 -03:00 [INF] HTTP POST /api/pets responded 201 in 346.6058 ms
+2026-06-11 00:10:23.487 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/pets - 201 null application/json; charset=utf-8 2135.0968ms
+2026-06-11 00:10:23.494 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/pets - 201 null application/json; charset=utf-8 402.6948ms
+2026-06-11 00:10:23.501 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:10:23.503 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:10:23.528 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:10:23.536 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:10:23.538 -03:00 [INF] Route matched with {action = "ObterPorDono", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ObterPorDono(System.Guid, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:10:23.543 -03:00 [INF] Route matched with {action = "ObterPorDono", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ObterPorDono(System.Guid, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:10:23.578 -03:00 [INF] Executed DbCommand (25ms) [Parameters=[@__donoId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."DataAtualizacao", p."DataCadastro", p."DonoId", p."Especie", p."Idade", p."Nome", p."Observacoes", p."Peso", p."Raca", p."Sexo", d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Pets" AS p
+INNER JOIN "Donos" AS d ON p."DonoId" = d."Id"
+WHERE p."DonoId" = @__donoId_0
+ORDER BY p."Nome"
+2026-06-11 00:10:23.578 -03:00 [INF] Executed DbCommand (16ms) [Parameters=[@__donoId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."DataAtualizacao", p."DataCadastro", p."DonoId", p."Especie", p."Idade", p."Nome", p."Observacoes", p."Peso", p."Raca", p."Sexo", d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Pets" AS p
+INNER JOIN "Donos" AS d ON p."DonoId" = d."Id"
+WHERE p."DonoId" = @__donoId_0
+ORDER BY p."Nome"
+2026-06-11 00:10:23.611 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:10:23.611 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:10:23.616 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API) in 69.4645ms
+2026-06-11 00:10:23.620 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API) in 60.7119ms
+2026-06-11 00:10:23.641 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:10:23.628 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:10:23.645 -03:00 [INF] HTTP GET /api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b responded 200 in 110.1753 ms
+2026-06-11 00:10:23.647 -03:00 [INF] HTTP GET /api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b responded 200 in 120.2496 ms
+2026-06-11 00:10:23.653 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 150.3745ms
+2026-06-11 00:10:23.662 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 161.2604ms
+2026-06-11 00:11:05.084 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/auth/me - application/json null
+2026-06-11 00:11:05.089 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.AuthController.Me (VetBook.API)'
+2026-06-11 00:11:05.095 -03:00 [INF] Route matched with {action = "Me", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Me() on controller VetBook.API.Controllers.AuthController (VetBook.API).
+2026-06-11 00:11:05.100 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:11:05.112 -03:00 [INF] Executed action VetBook.API.Controllers.AuthController.Me (VetBook.API) in 13.8953ms
+2026-06-11 00:11:05.115 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.AuthController.Me (VetBook.API)'
+2026-06-11 00:11:05.117 -03:00 [INF] HTTP GET /api/auth/me responded 200 in 28.3200 ms
+2026-06-11 00:11:05.135 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/auth/me - 200 null application/json; charset=utf-8 49.3678ms
+2026-06-11 00:11:05.743 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:11:05.743 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:11:05.745 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:11:05.751 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:05.753 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:05.756 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:11:05.757 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:11:05.760 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:11:05.761 -03:00 [INF] Route matched with {action = "ObterPorDono", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ObterPorDono(System.Guid, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:11:05.790 -03:00 [INF] Executed DbCommand (23ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:11:05.790 -03:00 [INF] Executed DbCommand (23ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:11:05.790 -03:00 [INF] Executed DbCommand (19ms) [Parameters=[@__donoId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."DataAtualizacao", p."DataCadastro", p."DonoId", p."Especie", p."Idade", p."Nome", p."Observacoes", p."Peso", p."Raca", p."Sexo", d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Pets" AS p
+INNER JOIN "Donos" AS d ON p."DonoId" = d."Id"
+WHERE p."DonoId" = @__donoId_0
+ORDER BY p."Nome"
+2026-06-11 00:11:05.809 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:11:05.811 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API) in 41.0417ms
+2026-06-11 00:11:05.813 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:11:05.814 -03:00 [INF] HTTP GET /api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b responded 200 in 58.8020 ms
+2026-06-11 00:11:05.817 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 71.5237ms
+2026-06-11 00:11:05.821 -03:00 [INF] Executed DbCommand (22ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:11:05.821 -03:00 [INF] Executed DbCommand (21ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:11:05.840 -03:00 [INF] Executed DbCommand (14ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:11:05.844 -03:00 [INF] Executed DbCommand (13ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:11:05.845 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:11:05.848 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:11:05.850 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 85.5634ms
+2026-06-11 00:11:05.852 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 89.0523ms
+2026-06-11 00:11:05.853 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:05.856 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:05.857 -03:00 [INF] HTTP GET /api/consultas responded 200 in 103.5972 ms
+2026-06-11 00:11:05.858 -03:00 [INF] HTTP GET /api/consultas responded 200 in 108.4544 ms
+2026-06-11 00:11:05.861 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 118.0481ms
+2026-06-11 00:11:05.863 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 120.2814ms
+2026-06-11 00:11:14.319 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/clinicas/ativas - application/json null
+2026-06-11 00:11:14.322 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:11:14.337 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/veterinarios/ativos - application/json null
+2026-06-11 00:11:14.814 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ClinicasController.ListarAtivas (VetBook.API)'
+2026-06-11 00:11:14.830 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:11:14.841 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API)'
+2026-06-11 00:11:14.841 -03:00 [INF] Route matched with {action = "ListarAtivas", controller = "Clinicas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListarAtivas(System.Threading.CancellationToken) on controller VetBook.API.Controllers.ClinicasController (VetBook.API).
+2026-06-11 00:11:14.941 -03:00 [INF] Route matched with {action = "ObterPorDono", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ObterPorDono(System.Guid, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:11:14.945 -03:00 [INF] Route matched with {action = "ListarAtivos", controller = "Veterinarios"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ListarAtivos(System.Threading.CancellationToken) on controller VetBook.API.Controllers.VeterinariosController (VetBook.API).
+2026-06-11 00:11:14.988 -03:00 [INF] Executed DbCommand (30ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Ativo", c."DataAtualizacao", c."DataCadastro", c."Email", c."Endereco", c."Nome", c."Telefone"
+FROM "Clinicas" AS c
+WHERE c."Ativo"
+ORDER BY c."Nome"
+2026-06-11 00:11:14.997 -03:00 [INF] Executed DbCommand (30ms) [Parameters=[@__donoId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."DataAtualizacao", p."DataCadastro", p."DonoId", p."Especie", p."Idade", p."Nome", p."Observacoes", p."Peso", p."Raca", p."Sexo", d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Pets" AS p
+INNER JOIN "Donos" AS d ON p."DonoId" = d."Id"
+WHERE p."DonoId" = @__donoId_0
+ORDER BY p."Nome"
+2026-06-11 00:11:15.687 -03:00 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT v."Id", v."Ativo", v."ClinicaId", v."Crmv", v."DataAtualizacao", v."DataCadastro", v."Email", v."Especialidade", v."Nome", v."Telefone", c."Id", c."Ativo", c."DataAtualizacao", c."DataCadastro", c."Email", c."Endereco", c."Nome", c."Telefone"
+FROM "Veterinarios" AS v
+LEFT JOIN "Clinicas" AS c ON v."ClinicaId" = c."Id"
+WHERE v."Ativo"
+ORDER BY v."Nome"
+2026-06-11 00:11:15.990 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.List`1[[VetBook.VeterinarioContext.Application.DTOs.ClinicaResponse, VetBook.VeterinarioContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:11:16.008 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:11:16.160 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API) in 1198.3381ms
+2026-06-11 00:11:16.129 -03:00 [INF] Executed action VetBook.API.Controllers.ClinicasController.ListarAtivas (VetBook.API) in 1179.4031ms
+2026-06-11 00:11:16.041 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.VeterinarioContext.Application.DTOs.VeterinarioResponse, VetBook.VeterinarioContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:11:16.375 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:11:16.387 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ClinicasController.ListarAtivas (VetBook.API)'
+2026-06-11 00:11:16.389 -03:00 [INF] Executed action VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API) in 826.1705ms
+2026-06-11 00:11:16.391 -03:00 [INF] HTTP GET /api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b responded 200 in 1566.4101 ms
+2026-06-11 00:11:16.510 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pets/dono/8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 2187.0682ms
+2026-06-11 00:11:16.503 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.VeterinariosController.ListarAtivos (VetBook.API)'
+2026-06-11 00:11:16.400 -03:00 [INF] HTTP GET /api/clinicas/ativas responded 200 in 1592.5706 ms
+2026-06-11 00:11:16.626 -03:00 [INF] HTTP GET /api/veterinarios/ativos responded 200 in 1786.4918 ms
+2026-06-11 00:11:16.635 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/clinicas/ativas - 200 null application/json; charset=utf-8 2315.8366ms
+2026-06-11 00:11:16.719 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/veterinarios/ativos - 200 null application/json; charset=utf-8 2382.0042ms
+2026-06-11 00:11:29.218 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?veterinarioId=d2b0d7e2-1824-4606-a16d-4412e709b863&dataInicio=2026-06-24T03:00:00.000Z&dataFim=2026-06-25T02:59:00.000Z&pageSize=100 - application/json null
+2026-06-11 00:11:29.727 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:29.746 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:11:30.169 -03:00 [INF] Executed DbCommand (25ms) [Parameters=[@__filtro_VeterinarioId_Value_0='?' (DbType = Guid), @__filtro_DataInicio_Value_1='?' (DbType = DateTime), @__filtro_DataFim_Value_2='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."VeterinarioId" = @__filtro_VeterinarioId_Value_0 AND c."DataConsulta" >= @__filtro_DataInicio_Value_1 AND c."DataConsulta" <= @__filtro_DataFim_Value_2
+2026-06-11 00:11:30.210 -03:00 [INF] Executed DbCommand (18ms) [Parameters=[@__filtro_VeterinarioId_Value_0='?' (DbType = Guid), @__filtro_DataInicio_Value_1='?' (DbType = DateTime), @__filtro_DataFim_Value_2='?' (DbType = DateTime), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."VeterinarioId" = @__filtro_VeterinarioId_Value_0 AND c."DataConsulta" >= @__filtro_DataInicio_Value_1 AND c."DataConsulta" <= @__filtro_DataFim_Value_2
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_4 OFFSET @__p_3
+2026-06-11 00:11:30.265 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:11:30.274 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 360.3252ms
+2026-06-11 00:11:30.280 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:30.284 -03:00 [INF] HTTP GET /api/consultas responded 200 in 558.5738 ms
+2026-06-11 00:11:30.288 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?veterinarioId=d2b0d7e2-1824-4606-a16d-4412e709b863&dataInicio=2026-06-24T03:00:00.000Z&dataFim=2026-06-25T02:59:00.000Z&pageSize=100 - 200 null application/json; charset=utf-8 1070.8339ms
+2026-06-11 00:11:39.147 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/consultas - application/json 192
+2026-06-11 00:11:39.220 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Agendar (VetBook.API)'
+2026-06-11 00:11:39.241 -03:00 [INF] Route matched with {action = "Agendar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Agendar(VetBook.AgendamentoContext.Application.DTOs.CreateConsultaRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:11:39.326 -03:00 [INF] Executed DbCommand (21ms) [Parameters=[@__veterinarioId_0='?' (DbType = Guid), @__inicio_1='?' (DbType = DateTime), @__fim_2='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Consultas" AS c
+    WHERE c."VeterinarioId" = @__veterinarioId_0 AND c."DataConsulta" >= @__inicio_1 AND c."DataConsulta" <= @__fim_2 AND c."StatusConsulta" <> 'Cancelada')
+2026-06-11 00:11:39.366 -03:00 [INF] Executed DbCommand (15ms) [Parameters=[@__petId_0='?' (DbType = Guid), @__inicio_1='?' (DbType = DateTime), @__fim_2='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Consultas" AS c
+    WHERE c."PetId" = @__petId_0 AND c."DataConsulta" >= @__inicio_1 AND c."DataConsulta" <= @__fim_2 AND c."StatusConsulta" <> 'Cancelada')
+2026-06-11 00:11:39.427 -03:00 [INF] Executed DbCommand (19ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?' (DbType = Guid), @p7='?', @p8='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Consultas" ("Id", "DataAtualizacao", "DataCadastro", "DataConsulta", "MotivoConsulta", "Observacoes", "PetId", "StatusConsulta", "VeterinarioId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+2026-06-11 00:11:39.445 -03:00 [INF] Consulta agendada: "81c8da24-849d-4fd0-b667-21b8d57c242c"
+2026-06-11 00:11:39.447 -03:00 [INF] Executing CreatedAtActionResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:11:39.457 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Agendar (VetBook.API) in 210.7054ms
+2026-06-11 00:11:39.462 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Agendar (VetBook.API)'
+2026-06-11 00:11:39.463 -03:00 [INF] HTTP POST /api/consultas responded 201 in 243.5880 ms
+2026-06-11 00:11:39.467 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/consultas - 201 null application/json; charset=utf-8 320.0266ms
+2026-06-11 00:11:39.658 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:11:39.658 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - application/json null
+2026-06-11 00:11:39.664 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:39.666 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:39.667 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:11:39.668 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:11:39.697 -03:00 [INF] Executed DbCommand (23ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:11:39.697 -03:00 [INF] Executed DbCommand (25ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:11:39.723 -03:00 [INF] Executed DbCommand (17ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:11:39.732 -03:00 [INF] Executed DbCommand (21ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:11:39.768 -03:00 [INF] Executed DbCommand (25ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:11:39.905 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:11:39.908 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 236.117ms
+2026-06-11 00:11:39.920 -03:00 [INF] Executed DbCommand (22ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:11:39.923 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:39.937 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:11:39.938 -03:00 [INF] HTTP GET /api/consultas responded 200 in 271.6968 ms
+2026-06-11 00:11:39.941 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 270.9268ms
+2026-06-11 00:11:39.948 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 289.0982ms
+2026-06-11 00:11:39.954 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:11:39.982 -03:00 [INF] HTTP GET /api/consultas responded 200 in 319.1798 ms
+2026-06-11 00:11:40.085 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=8389851a-e015-4c7c-bea1-16196957743b - 200 null application/json; charset=utf-8 424.6061ms
+2026-06-11 00:27:07.837 -03:00 [INF] Application is shutting down...
+2026-06-11 00:31:21.940 -03:00 [INF] Iniciando VetBook API com Supabase PostgreSQL...
+2026-06-11 00:31:23.838 -03:00 [INF] Conexao com Supabase PostgreSQL estabelecida com sucesso.
+2026-06-11 00:31:23.963 -03:00 [INF] VetBook API iniciada com sucesso.
+2026-06-11 00:31:23.989 -03:00 [INF] User profile is available. Using 'C:\Users\thaua\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-11 00:31:24.109 -03:00 [INF] Now listening on: http://localhost:5000
+2026-06-11 00:31:24.112 -03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-11 00:31:24.114 -03:00 [INF] Hosting environment: Production
+2026-06-11 00:31:24.115 -03:00 [INF] Content root path: C:\Users\thaua\OneDrive\Documentos\Claude\Projects\VetBook\backend\src\API
+2026-06-11 00:31:34.988 -03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json 44
+2026-06-11 00:31:35.099 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:31:35.138 -03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(VetBook.API.Controllers.LoginRequest, System.Threading.CancellationToken) on controller VetBook.API.Controllers.AuthController (VetBook.API).
+2026-06-11 00:31:36.502 -03:00 [INF] Executed DbCommand (119ms) [Parameters=[@__cleaned_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Donos" AS d
+WHERE d."Cpf" = @__cleaned_0
+LIMIT 1
+2026-06-11 00:31:37.517 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:31:37.564 -03:00 [INF] Executed action VetBook.API.Controllers.AuthController.Login (VetBook.API) in 2415.6881ms
+2026-06-11 00:31:37.572 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.AuthController.Login (VetBook.API)'
+2026-06-11 00:31:37.578 -03:00 [INF] HTTP POST /api/auth/login responded 200 in 2519.4249 ms
+2026-06-11 00:31:37.599 -03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 200 null application/json; charset=utf-8 2613.8763ms
+2026-06-11 00:31:37.922 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=dfa86cbf-cc64-4967-9693-572b8f0152bb - application/json null
+2026-06-11 00:31:37.922 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=dfa86cbf-cc64-4967-9693-572b8f0152bb - application/json null
+2026-06-11 00:31:37.922 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/pets/dono/dfa86cbf-cc64-4967-9693-572b8f0152bb - application/json null
+2026-06-11 00:31:38.008 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:31:38.008 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:31:38.008 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:31:38.023 -03:00 [INF] Route matched with {action = "ObterPorDono", controller = "Pets"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ObterPorDono(System.Guid, System.Threading.CancellationToken) on controller VetBook.API.Controllers.PetsController (VetBook.API).
+2026-06-11 00:31:38.028 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:31:38.027 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:31:38.264 -03:00 [INF] Executed DbCommand (31ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:31:38.361 -03:00 [INF] Executed DbCommand (27ms) [Parameters=[@__donoId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."DataAtualizacao", p."DataCadastro", p."DonoId", p."Especie", p."Idade", p."Nome", p."Observacoes", p."Peso", p."Raca", p."Sexo", d."Id", d."Cpf", d."DataAtualizacao", d."DataCadastro", d."Email", d."Endereco", d."Nome", d."SenhaHash", d."Telefone"
+FROM "Pets" AS p
+INNER JOIN "Donos" AS d ON p."DonoId" = d."Id"
+WHERE p."DonoId" = @__donoId_0
+ORDER BY p."Nome"
+2026-06-11 00:31:38.393 -03:00 [INF] Executed DbCommand (15ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:31:38.490 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[System.Collections.Generic.IEnumerable`1[[VetBook.CadastroContext.Application.DTOs.PetResponse, VetBook.CadastroContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-11 00:31:38.531 -03:00 [INF] Executed action VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API) in 503.0421ms
+2026-06-11 00:31:38.533 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.PetsController.ObterPorDono (VetBook.API)'
+2026-06-11 00:31:38.535 -03:00 [INF] HTTP GET /api/pets/dono/dfa86cbf-cc64-4967-9693-572b8f0152bb responded 200 in 580.3614 ms
+2026-06-11 00:31:38.539 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/pets/dono/dfa86cbf-cc64-4967-9693-572b8f0152bb - 200 null application/json; charset=utf-8 616.6429ms
+2026-06-11 00:31:38.540 -03:00 [INF] Executed DbCommand (124ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:31:38.556 -03:00 [INF] Executed DbCommand (17ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:31:38.597 -03:00 [INF] Executed DbCommand (20ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:31:38.597 -03:00 [INF] Executed DbCommand (20ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:31:38.654 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:31:38.654 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:31:38.669 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 638.3524ms
+2026-06-11 00:31:38.669 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 634.1844ms
+2026-06-11 00:31:38.673 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:31:38.675 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:31:38.677 -03:00 [INF] HTTP GET /api/consultas responded 200 in 735.0177 ms
+2026-06-11 00:31:38.679 -03:00 [INF] HTTP GET /api/consultas responded 200 in 741.4528 ms
+2026-06-11 00:31:38.685 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=10&donoId=dfa86cbf-cc64-4967-9693-572b8f0152bb - 200 null application/json; charset=utf-8 763.1805ms
+2026-06-11 00:31:38.689 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=dfa86cbf-cc64-4967-9693-572b8f0152bb - 200 null application/json; charset=utf-8 767.1365ms
+2026-06-11 00:31:41.913 -03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=dfa86cbf-cc64-4967-9693-572b8f0152bb - application/json null
+2026-06-11 00:31:41.959 -03:00 [INF] Executing endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:31:41.961 -03:00 [INF] Route matched with {action = "Listar", controller = "Consultas"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Listar(VetBook.AgendamentoContext.Domain.Interfaces.ConsultaFiltro, System.Threading.CancellationToken) on controller VetBook.API.Controllers.ConsultasController (VetBook.API).
+2026-06-11 00:31:42.042 -03:00 [INF] Executed DbCommand (21ms) [Parameters=[@__filtro_DonoId_Value_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id"
+FROM "Pets" AS p
+WHERE p."DonoId" = @__filtro_DonoId_Value_0
+2026-06-11 00:31:42.066 -03:00 [INF] Executed DbCommand (17ms) [Parameters=[@__petIds_0='?' (DbType = Object)], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+2026-06-11 00:31:42.088 -03:00 [INF] Executed DbCommand (16ms) [Parameters=[@__petIds_0='?' (DbType = Object), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."DataAtualizacao", c."DataCadastro", c."DataConsulta", c."MotivoConsulta", c."Observacoes", c."PetId", c."StatusConsulta", c."VeterinarioId"
+FROM "Consultas" AS c
+WHERE c."PetId" = ANY (@__petIds_0)
+ORDER BY c."DataConsulta" DESC
+LIMIT @__p_2 OFFSET @__p_1
+2026-06-11 00:31:42.095 -03:00 [INF] Executing OkObjectResult, writing value of type 'VetBook.SharedKernel.Common.ApiResponse`1[[VetBook.SharedKernel.Common.PagedResult`1[[VetBook.AgendamentoContext.Application.DTOs.ConsultaResponse, VetBook.AgendamentoContext.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], VetBook.SharedKernel, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-11 00:31:42.098 -03:00 [INF] Executed action VetBook.API.Controllers.ConsultasController.Listar (VetBook.API) in 132.9359ms
+2026-06-11 00:31:42.100 -03:00 [INF] Executed endpoint 'VetBook.API.Controllers.ConsultasController.Listar (VetBook.API)'
+2026-06-11 00:31:42.103 -03:00 [INF] HTTP GET /api/consultas responded 200 in 153.9095 ms
+2026-06-11 00:31:42.107 -03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/consultas?page=1&pageSize=100&donoId=dfa86cbf-cc64-4967-9693-572b8f0152bb - 200 null application/json; charset=utf-8 194.1459ms
+2026-06-11 00:31:45.930 -03:00 [INF] Application is shutting down...

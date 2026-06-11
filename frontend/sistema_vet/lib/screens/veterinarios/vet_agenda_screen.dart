@@ -416,6 +416,21 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
     );
   }
 
+  Future<void> _executar(Future<void> Function(String token) acao, String msg, Color cor) async {
+    try {
+      final token = await AdminAuthService.getAdminToken() ?? '';
+      await acao(token);
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(msg), backgroundColor: cor));
+      _carregar();
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('Erro: $e'), backgroundColor: AppColors.error));
+    }
+  }
+
   Future<void> _confirmar(ConsultaModel c) async {
     final ok = await showDialog<bool>(
       context: context,
@@ -425,8 +440,7 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
         content: Text('Confirmar a consulta de ${c.tituloPet} às '
             '${DateFormat('HH:mm').format(c.dataConsulta.toLocal())}?'),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(context, false),
-              child: const Text('Nao')),
+          TextButton(onPressed: () => Navigator.pop(context, false), child: const Text('Nao')),
           ElevatedButton(
             onPressed: () => Navigator.pop(context, true),
             style: ElevatedButton.styleFrom(backgroundColor: AppColors.success),
@@ -436,18 +450,8 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
       ),
     );
     if (ok != true) return;
-    try {
-      final token = await AdminAuthService.getAdminToken();
-      await ConsultaService.confirmar(c.id, customToken: token);
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-        content: Text('Consulta confirmada!'), backgroundColor: AppColors.success));
-      _carregar();
-    } catch (e) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Erro: $e'), backgroundColor: AppColors.error));
-    }
+    await _executar((t) => ConsultaService.confirmar(c.id, customToken: t),
+        'Consulta confirmada!', AppColors.success);
   }
 
   Future<void> _cancelar(ConsultaModel c) async {
@@ -456,8 +460,7 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
       context: context,
       builder: (_) => AlertDialog(
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-        title: const Text('Cancelar Consulta',
-            style: TextStyle(color: AppColors.error)),
+        title: const Text('Cancelar Consulta', style: TextStyle(color: AppColors.error)),
         content: Column(mainAxisSize: MainAxisSize.min, children: [
           Text('Consulta de ${c.tituloPet} às '
               '${DateFormat('HH:mm').format(c.dataConsulta.toLocal())}'),
@@ -472,8 +475,7 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
           ),
         ]),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(context, false),
-              child: const Text('Voltar')),
+          TextButton(onPressed: () => Navigator.pop(context, false), child: const Text('Voltar')),
           ElevatedButton(
             onPressed: () => Navigator.pop(context, true),
             style: ElevatedButton.styleFrom(backgroundColor: AppColors.error),
@@ -483,20 +485,10 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
       ),
     );
     if (ok != true) return;
-    try {
-      final token  = await AdminAuthService.getAdminToken();
-      final motivo = motivoCtrl.text.trim().isEmpty
-          ? 'Cancelado pelo administrador' : motivoCtrl.text.trim();
-      await ConsultaService.cancelar(c.id, motivo, customToken: token);
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-        content: Text('Consulta cancelada.'), backgroundColor: AppColors.error));
-      _carregar();
-    } catch (e) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Erro: $e'), backgroundColor: AppColors.error));
-    }
+    final motivo = motivoCtrl.text.trim().isEmpty
+        ? 'Cancelado pelo administrador' : motivoCtrl.text.trim();
+    await _executar((t) => ConsultaService.cancelar(c.id, motivo, customToken: t),
+        'Consulta cancelada.', AppColors.error);
   }
 
   Future<void> _finalizar(ConsultaModel c) async {
@@ -505,8 +497,7 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
       context: context,
       builder: (_) => AlertDialog(
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-        title: const Text('Finalizar Consulta',
-            style: TextStyle(color: AppColors.primary)),
+        title: const Text('Finalizar Consulta', style: TextStyle(color: AppColors.primary)),
         content: Column(mainAxisSize: MainAxisSize.min, children: [
           Text('Finalizar consulta de ${c.tituloPet}?'),
           const SizedBox(height: 12),
@@ -520,8 +511,7 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
           ),
         ]),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(context, false),
-              child: const Text('Voltar')),
+          TextButton(onPressed: () => Navigator.pop(context, false), child: const Text('Voltar')),
           ElevatedButton(
             onPressed: () => Navigator.pop(context, true),
             style: ElevatedButton.styleFrom(backgroundColor: AppColors.primary),
@@ -531,18 +521,8 @@ class _VetAgendaScreenState extends State<VetAgendaScreen> {
       ),
     );
     if (ok != true) return;
-    try {
-      final token = await AdminAuthService.getAdminToken();
-      await ConsultaService.finalizar(c.id, obsCtrl.text.trim(), customToken: token);
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-        content: Text('Consulta finalizada!'), backgroundColor: AppColors.primary));
-      _carregar();
-    } catch (e) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Erro: $e'), backgroundColor: AppColors.error));
-    }
+    await _executar((t) => ConsultaService.finalizar(c.id, obsCtrl.text.trim(), customToken: t),
+        'Consulta finalizada!', AppColors.primary);
   }
 
   Widget _instrucaoSelecionar() => Center(

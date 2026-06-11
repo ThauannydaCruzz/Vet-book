@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VetBook.AgendamentoContext.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+762e45d44ae84904d5184d175cebd9f99c2f1699")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6fe285a90821589c942997a83e6b2233ab74b941")]
 [assembly: System.Reflection.AssemblyProductAttribute("VetBook.AgendamentoContext.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VetBook.AgendamentoContext.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

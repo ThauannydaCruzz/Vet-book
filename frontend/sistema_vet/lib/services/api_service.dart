@@ -1,10 +1,11 @@
 import 'dart:convert';
+import 'dart:io';
 import 'package:http/http.dart' as http;
 import 'auth_service.dart';
 
 class ApiException implements Exception {
   final String message;
-  final int? statusCode; // Código HTTP (ex: 400, 401, 404, 500)
+  final int? statusCode;
   ApiException(this.message, {this.statusCode});
 
   @override
@@ -17,9 +18,15 @@ class ApiService {
     bool auth = true,
     String? customToken,
   }) async {
-    final headers = await _headers(auth: auth, customToken: customToken);
-    final response = await http.get(Uri.parse(url), headers: headers);
-    return _parse(response);
+    try {
+      final headers = await _headers(auth: auth, customToken: customToken);
+      final response = await http.get(Uri.parse(url), headers: headers);
+      return _parse(response);
+    } on SocketException {
+      throw ApiException('Sem conexao com o servidor. Verifique se o backend esta rodando.');
+    } on http.ClientException {
+      throw ApiException('Nao foi possivel conectar ao servidor. Tente novamente.');
+    }
   }
 
   static Future<Map<String, dynamic>> post(
@@ -28,13 +35,19 @@ class ApiService {
     bool auth = true,
     String? customToken,
   }) async {
-    final headers = await _headers(auth: auth, customToken: customToken);
-    final response = await http.post(
-      Uri.parse(url),
-      headers: headers,
-      body: jsonEncode(body),
-    );
-    return _parse(response);
+    try {
+      final headers = await _headers(auth: auth, customToken: customToken);
+      final response = await http.post(
+        Uri.parse(url),
+        headers: headers,
+        body: jsonEncode(body),
+      );
+      return _parse(response);
+    } on SocketException {
+      throw ApiException('Sem conexao com o servidor. Verifique se o backend esta rodando.');
+    } on http.ClientException {
+      throw ApiException('Nao foi possivel conectar ao servidor. Tente novamente.');
+    }
   }
 
   static Future<Map<String, dynamic>> put(
@@ -43,13 +56,19 @@ class ApiService {
     bool auth = true,
     String? customToken,
   }) async {
-    final headers = await _headers(auth: auth, customToken: customToken);
-    final response = await http.put(
-      Uri.parse(url),
-      headers: headers,
-      body: jsonEncode(body),
-    );
-    return _parse(response);
+    try {
+      final headers = await _headers(auth: auth, customToken: customToken);
+      final response = await http.put(
+        Uri.parse(url),
+        headers: headers,
+        body: jsonEncode(body),
+      );
+      return _parse(response);
+    } on SocketException {
+      throw ApiException('Sem conexao com o servidor. Verifique se o backend esta rodando.');
+    } on http.ClientException {
+      throw ApiException('Nao foi possivel conectar ao servidor. Tente novamente.');
+    }
   }
 
   static Future<Map<String, dynamic>> patch(
@@ -58,13 +77,19 @@ class ApiService {
     bool auth = true,
     String? customToken,
   }) async {
-    final headers = await _headers(auth: auth, customToken: customToken);
-    final response = await http.patch(
-      Uri.parse(url),
-      headers: headers,
-      body: body != null ? jsonEncode(body) : null,
-    );
-    return _parse(response);
+    try {
+      final headers = await _headers(auth: auth, customToken: customToken);
+      final response = await http.patch(
+        Uri.parse(url),
+        headers: headers,
+        body: body != null ? jsonEncode(body) : null,
+      );
+      return _parse(response);
+    } on SocketException {
+      throw ApiException('Sem conexao com o servidor. Verifique se o backend esta rodando.');
+    } on http.ClientException {
+      throw ApiException('Nao foi possivel conectar ao servidor. Tente novamente.');
+    }
   }
 
   static Future<Map<String, dynamic>> delete(
@@ -72,9 +97,15 @@ class ApiService {
     bool auth = true,
     String? customToken,
   }) async {
-    final headers = await _headers(auth: auth, customToken: customToken);
-    final response = await http.delete(Uri.parse(url), headers: headers);
-    return _parse(response);
+    try {
+      final headers = await _headers(auth: auth, customToken: customToken);
+      final response = await http.delete(Uri.parse(url), headers: headers);
+      return _parse(response);
+    } on SocketException {
+      throw ApiException('Sem conexao com o servidor. Verifique se o backend esta rodando.');
+    } on http.ClientException {
+      throw ApiException('Nao foi possivel conectar ao servidor. Tente novamente.');
+    }
   }
 
   static Future<Map<String, String>> _headers({
